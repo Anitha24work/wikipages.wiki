@@ -1,4 +1,3 @@
-# Home
 
 ## Pages
 - [[View]]
