@@ -1,5 +1,15 @@
 # Manage
 
+## Pages
+- [[Home]]
+- [[View]]
+- [[Taxes]]
+- [[Maintenance]]
+- [[Help]]
+
+
+# Manage
+
 ## Vending Machines
 The Vending Machines page under the Manage section allows you to monitor, filter, and manage all vending machines from a centralized dashboard.
 
