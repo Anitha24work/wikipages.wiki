@@ -1,3 +1,11 @@
+## Pages
+- [[Home]]
+- [[Manage]]
+- [[View]]
+- [[Maintenance]]
+- [[Help]]
+
+
 # Taxes
 
 The Taxes page provides monthly tax summaries, detailed VAT reports, and access to previously filed tax records for compliance and financial management.
