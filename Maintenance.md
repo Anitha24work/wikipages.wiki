@@ -1,3 +1,12 @@
+
+## Pages
+- [[Home]]
+- [[View]]
+- [[Taxes]]
+- [[Manage]]
+- [[Help]]
+
+
 # Maintenance – Service Request
 
 The Service Request page allows you to create, monitor, and manage maintenance requests for vending machines.
