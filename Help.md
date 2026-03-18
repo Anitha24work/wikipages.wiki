@@ -1,3 +1,11 @@
+## Pages
+- [[Home]]
+- [[Manage]]
+- [[View]]
+- [[Maintenance]]
+- [[Taxes]]
+
+
 # Help
 
 The Help page provides quick access to support resources, documentation, and important legal information.
