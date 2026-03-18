@@ -1,3 +1,13 @@
+# View
+
+## Pages
+- [[Home]]
+- [[Manage]]
+- [[Taxes]]
+- [[Maintenance]]
+- [[Help]]
+
+
 # View – Sales Analytics
 
 The Sales Analytics page provides a complete overview of your sales performance, location insights, payment analysis, and product trends in one centralized dashboard.
