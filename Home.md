@@ -2,7 +2,7 @@
 
 ## Pages
 - [[View]]
-- [[manage]]
+- [[Manage]]
 - [[Taxes]]
 - [[Maintenance]]
 - [[Help]]
